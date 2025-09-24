@@ -1,0 +1,20 @@
+n = int(input())
+
+matrix = []
+
+for _ in range(n):
+    data = [int(el) for el in input().split(", ")]
+    matrix.append(data)
+
+first_diagonal = []
+second_diagonal = []
+
+for index in range(n):
+    first_diagonal.append(matrix[index][index])
+    second_diagonal.append(matrix[index][n - 1 - index])
+
+sum_first_diagonal = sum(first_diagonal)
+sum_second_diagonal = sum(second_diagonal)
+
+print(f"First diagonal: {first_diagonal} Sum: {sum_first_diagonal}")
+print(f"Second diagonal: {second_diagonal} Sum: {sum_second_diagonal}")
